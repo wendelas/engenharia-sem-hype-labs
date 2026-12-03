@@ -1,0 +1,14 @@
+[
+  { "classe": "codigo-completo", "q": "F1234567" },
+  { "classe": "codigo-parcial", "q": "F123" },
+  { "classe": "email", "q": "marina.lima@example.invalid" },
+  { "classe": "telefone", "q": "+55 (11) 91234-5678" },
+  { "classe": "nome", "q": "marina" },
+  { "classe": "nome-com-erro", "q": "marnia" },
+  { "classe": "nome-cargo", "q": "marina engenheira" },
+  { "classe": "nome-unidade", "q": "marina plat" },
+  { "classe": "nome-cargo-unidade", "q": "marina engenheira 0420" },
+  { "classe": "unidade-sem-pessoas", "q": "laboratorio" },
+  { "classe": "termo-desconhecido", "q": "marina zxqv" },
+  { "classe": "repeticao", "q": "marina marina" }
+]

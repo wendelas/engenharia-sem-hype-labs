@@ -1,0 +1,9 @@
+node_modules/
+.env
+results/
+*.log
+.DS_Store
+# Nunca versionar dados reais, dumps ou exports de produção
+dumps/
+*.bson
+*.archive

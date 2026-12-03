@@ -1,0 +1,12 @@
+{
+  "name": "engenharia-sem-hype-labs",
+  "private": true,
+  "description": "Laboratórios reproduzíveis da série Engenharia sem Hype",
+  "type": "module",
+  "workspaces": ["labs/*"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  }
+}

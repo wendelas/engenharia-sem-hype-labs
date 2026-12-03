@@ -1,0 +1,17 @@
+# Ambiente de LABORATÓRIO. A imagem atlas-local não é alvo de produção.
+# Fixe a tag (ou o digest) depois da primeira validação e registre no resultado do benchmark.
+services:
+  mongodb:
+    image: mongodb/mongodb-atlas-local:latest
+    # Parte 2: Automated Embedding exige a tag :preview e VOYAGE_API_KEY.
+    container_name: esh-mongodb
+    ports:
+      - "27017:27017"
+    environment:
+      VOYAGE_API_KEY: ${VOYAGE_API_KEY:-}
+    volumes:
+      - esh-data:/data/db
+      - esh-config:/data/configdb
+volumes:
+  esh-data:
+  esh-config:
